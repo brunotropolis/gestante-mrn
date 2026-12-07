@@ -2,14 +2,14 @@
    Tudo que muda fica neste bloco CONFIG. */
 window.CONFIG = {
   // Primeira Black. Depois dela o contador pula sozinho pra terça seguinte.
-  primeiraBlack: '2026-11-10',
+  primeiraBlack: '2026-12-15',
   // Última terça de Black ('AAAA-MM-DD'). null = continua toda terça até alguém preencher.
   ultimaBlack: null,
   // Link RESERVA da página de "entrando no grupo". O normal é o distribuidor do meteórico v2
   // (/api/entrar) escolher o grupo pelo WhatsApp (veteranas x novas, mesmo grupo de antes) e
   // esse link substituir o daqui. Reserva = grupo captando de 31/10 (Black #1 e Clube novas #1).
   linkGrupo: {
-    'black-maternity': 'https://chat.whatsapp.com/FeuFcLjMqtG8nfRo9aGTMX',
+    'black-maternity': 'https://chat.whatsapp.com/LnHgwlleuOa5mwlFoOhk2n' /* 07/12: reserva aponta pro CLUBE DA GESTANTE #1 */,
     'clube-gestante': 'https://chat.whatsapp.com/LnHgwlleuOa5mwlFoOhk2n',
     'clube-do-bebe': 'https://chat.whatsapp.com/FjxNqnmAiJ292VYv0BdSkI'
   }
